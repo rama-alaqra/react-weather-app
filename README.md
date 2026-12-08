@@ -1,4 +1,4 @@
-# ReactAppWeather
+# React Weather App
 ### Description
 This is a React application that uses the OpenWeatherMap API to display weather information for a user-specified city. The application displays weather information for the next 5 days, with a description of the weather, an icon representing the weather conditions, and the temperature in Celsius.
 
