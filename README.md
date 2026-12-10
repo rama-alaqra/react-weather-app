@@ -35,3 +35,10 @@ https://user-images.githubusercontent.com/110572038/234407627-ef0c5424-6865-444e
 
 
 
+
+
+### Live demo
+https://react-weather-app-omega-wheat.vercel.app
+
+### API key
+The OpenWeatherMap key is not stored in this repository. The app calls `/api/forecast`, a Vercel serverless function in `ReactAppWeather/api/forecast.js`, which reads the key from the `OPENWEATHER_API_KEY` environment variable on the server.
